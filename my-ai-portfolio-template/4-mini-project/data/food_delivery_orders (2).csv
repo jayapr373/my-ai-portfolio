@@ -1,0 +1,501 @@
+order_id,restaurant,cuisine,delivery_minutes,food_rating,delivery_rating,comment
+ORD00001,Dosa Corner,South Indian,33,5,4,
+ORD00002,Sushi Zen,Japanese,50,4,3,
+ORD00003,Thai Orchid,Thai,30,5,5,Food was delicious.
+ORD00004,Burger Barn,American,15,4,5,Super quick delivery! Food was delicious.
+ORD00005,Burger Barn,American,31,3,4,
+ORD00006,Pizza Planet,Italian,20,3,4,
+ORD00007,Dosa Corner,South Indian,33,5,5,Food was delicious.
+ORD00008,Taco Fiesta,Mexican,36,3,4,It was okay.
+ORD00009,Dosa Corner,South Indian,23,4,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00010,Burger Barn,American,32,4,4,Food was delicious.
+ORD00011,Sushi Zen,Japanese,44,5,3,"Loved it, will order again."
+ORD00012,Taco Fiesta,Mexican,28,5,5,"Loved it, will order again."
+ORD00013,Green Bowl,Healthy,19,5,5,"Arrived early, very happy. Food was delicious."
+ORD00014,Dosa Corner,South Indian,27,5,5,
+ORD00015,Sushi Zen,Japanese,38,4,2,"Loved it, will order again."
+ORD00016,Thai Orchid,Thai,32,4,4,Great taste and good portions.
+ORD00017,Taco Fiesta,Mexican,46,4,4,"Loved it, will order again."
+ORD00018,Pizza Planet,Italian,28,3,5,"Decent, nothing special."
+ORD00019,Thai Orchid,Thai,55,4,1,Delivery took way too long. Great taste and good portions.
+ORD00020,Pizza Planet,Italian,25,4,5,Super quick delivery! Food was delicious.
+ORD00021,Dosa Corner,South Indian,37,4,3,Food was delicious.
+ORD00022,Green Bowl,Healthy,13,4,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00023,Pizza Planet,Italian,20,5,5,
+ORD00024,Spice Route,Indian,31,4,5,Food was delicious.
+ORD00025,Spice Route,Indian,38,5,4,"Loved it, will order again."
+ORD00026,Thai Orchid,Thai,41,5,3,Great taste and good portions.
+ORD00027,Taco Fiesta,Mexican,35,3,3,"Decent, nothing special."
+ORD00028,Spice Route,Indian,40,5,3,Great taste and good portions.
+ORD00029,Dosa Corner,South Indian,27,5,4,Food was delicious.
+ORD00030,Dosa Corner,South Indian,30,5,4,Food was delicious.
+ORD00031,Thai Orchid,Thai,49,2,3,Portion was too small.
+ORD00032,Sushi Zen,Japanese,41,4,3,Great taste and good portions.
+ORD00033,Taco Fiesta,Mexican,30,5,5,
+ORD00034,Pizza Planet,Italian,18,5,5,"Super quick delivery! Loved it, will order again."
+ORD00035,Spice Route,Indian,28,4,5,Food was delicious.
+ORD00036,Dosa Corner,South Indian,44,4,3,Food was delicious.
+ORD00037,Green Bowl,Healthy,29,5,4,"Loved it, will order again."
+ORD00038,Pizza Planet,Italian,35,4,4,
+ORD00039,Pizza Planet,Italian,12,4,5,
+ORD00040,Dragon Wok,Chinese,35,4,4,Food was delicious.
+ORD00041,Burger Barn,American,23,5,4,
+ORD00042,Thai Orchid,Thai,60,2,1,
+ORD00043,Dosa Corner,South Indian,27,4,5,"Loved it, will order again."
+ORD00044,Pizza Planet,Italian,37,4,5,
+ORD00045,Sushi Zen,Japanese,46,4,4,Food was delicious.
+ORD00046,Thai Orchid,Thai,54,4,2,Waited forever for this order. Food was delicious.
+ORD00047,Burger Barn,American,21,3,5,Super quick delivery!
+ORD00048,Dragon Wok,Chinese,50,3,2,Average experience.
+ORD00049,Sushi Zen,Japanese,58,3,2,Delivery took way too long.
+ORD00050,Spice Route,Indian,41,5,3,Great taste and good portions.
+ORD00051,Dragon Wok,Chinese,33,5,5,
+ORD00052,Taco Fiesta,Mexican,22,5,4,Super quick delivery! Food was delicious.
+ORD00053,Sushi Zen,Japanese,37,5,4,Great taste and good portions.
+ORD00054,Thai Orchid,Thai,49,5,3,
+ORD00055,Pizza Planet,Italian,40,4,4,
+ORD00056,Green Bowl,Healthy,21,5,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00057,Dragon Wok,Chinese,32,4,4,Food was delicious.
+ORD00058,Pizza Planet,Italian,36,4,3,"Loved it, will order again."
+ORD00059,Biryani House,Biryani,44,5,3,"Loved it, will order again."
+ORD00060,Thai Orchid,Thai,33,4,5,"Loved it, will order again."
+ORD00061,Burger Barn,American,17,4,4,Fast and smooth delivery. Food was delicious.
+ORD00062,Pizza Planet,Italian,33,3,4,It was okay.
+ORD00063,Dragon Wok,Chinese,70,3,1,Arrived much later than expected.
+ORD00064,Green Bowl,Healthy,20,4,4,Super quick delivery! Food was delicious.
+ORD00065,Spice Route,Indian,48,3,3,Average experience.
+ORD00066,Spice Route,Indian,30,5,4,Food was delicious.
+ORD00067,Thai Orchid,Thai,49,4,3,"Loved it, will order again."
+ORD00068,Sushi Zen,Japanese,38,2,3,Portion was too small.
+ORD00069,Dragon Wok,Chinese,37,3,3,
+ORD00070,Pizza Planet,Italian,31,3,5,
+ORD00071,Dragon Wok,Chinese,31,4,4,Great taste and good portions.
+ORD00072,Dragon Wok,Chinese,38,3,4,
+ORD00073,Green Bowl,Healthy,28,4,5,Great taste and good portions.
+ORD00074,Thai Orchid,Thai,22,5,5,"Arrived early, very happy. Great taste and good portions."
+ORD00075,Sushi Zen,Japanese,39,5,4,Food was delicious.
+ORD00076,Thai Orchid,Thai,69,3,1,Waited forever for this order.
+ORD00077,Taco Fiesta,Mexican,36,5,3,Great taste and good portions.
+ORD00078,Sushi Zen,Japanese,47,4,3,
+ORD00079,Burger Barn,American,25,4,5,Super quick delivery! Food was delicious.
+ORD00080,Green Bowl,Healthy,30,5,5,"Loved it, will order again."
+ORD00081,Taco Fiesta,Mexican,29,2,4,Food was bland.
+ORD00082,Biryani House,Biryani,32,5,4,Great taste and good portions.
+ORD00083,Sushi Zen,Japanese,35,5,4,Food was delicious.
+ORD00084,Pizza Planet,Italian,20,4,5,Fast and smooth delivery. Food was delicious.
+ORD00085,Sushi Zen,Japanese,43,4,4,
+ORD00086,Burger Barn,American,26,4,4,
+ORD00087,Thai Orchid,Thai,44,4,2,Great taste and good portions.
+ORD00088,Green Bowl,Healthy,27,5,4,Food was delicious.
+ORD00089,Taco Fiesta,Mexican,33,5,4,
+ORD00090,Dragon Wok,Chinese,35,4,4,"Loved it, will order again."
+ORD00091,Pizza Planet,Italian,21,4,5,Fast and smooth delivery. Food was delicious.
+ORD00092,Taco Fiesta,Mexican,41,5,3,Great taste and good portions.
+ORD00093,Pizza Planet,Italian,26,3,4,Average experience.
+ORD00094,Taco Fiesta,Mexican,55,4,2,
+ORD00095,Thai Orchid,Thai,50,4,2,"Loved it, will order again."
+ORD00096,Thai Orchid,Thai,32,5,4,Great taste and good portions.
+ORD00097,Biryani House,Biryani,36,5,4,Great taste and good portions.
+ORD00098,Biryani House,Biryani,41,5,3,Food was delicious.
+ORD00099,Taco Fiesta,Mexican,26,4,5,Food was delicious.
+ORD00100,Sushi Zen,Japanese,61,2,1,Delivery took way too long. Food arrived cold.
+ORD00101,Pizza Planet,Italian,35,4,3,"Loved it, will order again."
+ORD00102,Thai Orchid,Thai,43,5,3,"Loved it, will order again."
+ORD00103,Pizza Planet,Italian,27,4,5,"Loved it, will order again."
+ORD00104,Dosa Corner,South Indian,35,5,4,Food was delicious.
+ORD00105,Green Bowl,Healthy,27,4,5,Food was delicious.
+ORD00106,Pizza Planet,Italian,46,3,2,It was okay.
+ORD00107,Thai Orchid,Thai,39,5,4,Great taste and good portions.
+ORD00108,Green Bowl,Healthy,31,3,5,"Decent, nothing special."
+ORD00109,Pizza Planet,Italian,21,4,5,"Arrived early, very happy. Loved it, will order again."
+ORD00110,Dosa Corner,South Indian,29,4,4,"Loved it, will order again."
+ORD00111,Pizza Planet,Italian,18,3,4,
+ORD00112,Green Bowl,Healthy,28,5,3,Great taste and good portions.
+ORD00113,Burger Barn,American,23,4,4,Fast and smooth delivery. Great taste and good portions.
+ORD00114,Thai Orchid,Thai,60,3,2,Arrived much later than expected.
+ORD00115,Spice Route,Indian,31,3,5,"Decent, nothing special."
+ORD00116,Spice Route,Indian,43,2,3,Portion was too small.
+ORD00117,Taco Fiesta,Mexican,49,5,3,
+ORD00118,Sushi Zen,Japanese,50,5,2,Great taste and good portions.
+ORD00119,Biryani House,Biryani,27,5,5,Great taste and good portions.
+ORD00120,Thai Orchid,Thai,53,5,3,Waited forever for this order. Food was delicious.
+ORD00121,Pizza Planet,Italian,32,2,4,Food was bland.
+ORD00122,Pizza Planet,Italian,24,3,5,Super quick delivery!
+ORD00123,Taco Fiesta,Mexican,27,5,4,Food was delicious.
+ORD00124,Dragon Wok,Chinese,36,4,5,Food was delicious.
+ORD00125,Taco Fiesta,Mexican,29,2,4,Food arrived cold.
+ORD00126,Spice Route,Indian,23,5,5,
+ORD00127,Taco Fiesta,Mexican,37,4,4,Great taste and good portions.
+ORD00128,Sushi Zen,Japanese,44,5,2,"Loved it, will order again."
+ORD00129,Burger Barn,American,13,2,4,Super quick delivery! Quality was disappointing.
+ORD00130,Dosa Corner,South Indian,24,5,5,
+ORD00131,Pizza Planet,Italian,32,4,4,Food was delicious.
+ORD00132,Sushi Zen,Japanese,52,4,2,"Delivery took way too long. Loved it, will order again."
+ORD00133,Green Bowl,Healthy,25,3,5,"Arrived early, very happy."
+ORD00134,Spice Route,Indian,47,4,3,
+ORD00135,Taco Fiesta,Mexican,55,3,3,Arrived much later than expected.
+ORD00136,Dragon Wok,Chinese,31,4,4,Great taste and good portions.
+ORD00137,Green Bowl,Healthy,57,5,2,"Waited forever for this order. Loved it, will order again."
+ORD00138,Green Bowl,Healthy,30,5,3,Food was delicious.
+ORD00139,Burger Barn,American,26,4,5,"Loved it, will order again."
+ORD00140,Dosa Corner,South Indian,13,4,5,"Arrived early, very happy. Food was delicious."
+ORD00141,Biryani House,Biryani,46,5,3,"Loved it, will order again."
+ORD00142,Burger Barn,American,29,5,4,Great taste and good portions.
+ORD00143,Taco Fiesta,Mexican,40,4,4,
+ORD00144,Dragon Wok,Chinese,26,3,3,Average experience.
+ORD00145,Sushi Zen,Japanese,55,4,2,Waited forever for this order. Great taste and good portions.
+ORD00146,Burger Barn,American,14,4,5,Fast and smooth delivery. Great taste and good portions.
+ORD00147,Dragon Wok,Chinese,27,3,5,
+ORD00148,Spice Route,Indian,25,4,5,Fast and smooth delivery. Food was delicious.
+ORD00149,Burger Barn,American,19,2,4,Super quick delivery! Portion was too small.
+ORD00150,Taco Fiesta,Mexican,39,5,3,"Loved it, will order again."
+ORD00151,Taco Fiesta,Mexican,27,4,5,"Loved it, will order again."
+ORD00152,Sushi Zen,Japanese,44,5,3,
+ORD00153,Dragon Wok,Chinese,58,2,2,
+ORD00154,Thai Orchid,Thai,42,4,4,Great taste and good portions.
+ORD00155,Green Bowl,Healthy,45,4,3,
+ORD00156,Spice Route,Indian,40,3,4,Average experience.
+ORD00157,Biryani House,Biryani,40,5,4,Great taste and good portions.
+ORD00158,Thai Orchid,Thai,40,3,4,
+ORD00159,Thai Orchid,Thai,69,5,1,Delivery took way too long. Great taste and good portions.
+ORD00160,Taco Fiesta,Mexican,26,5,5,
+ORD00161,Green Bowl,Healthy,22,3,5,"Arrived early, very happy."
+ORD00162,Sushi Zen,Japanese,45,4,2,"Loved it, will order again."
+ORD00163,Thai Orchid,Thai,37,3,4,"Decent, nothing special."
+ORD00164,Dosa Corner,South Indian,34,4,5,Food was delicious.
+ORD00165,Taco Fiesta,Mexican,47,5,4,Food was delicious.
+ORD00166,Green Bowl,Healthy,36,3,4,"Decent, nothing special."
+ORD00167,Sushi Zen,Japanese,54,3,2,Waited forever for this order.
+ORD00168,Biryani House,Biryani,36,5,4,"Loved it, will order again."
+ORD00169,Pizza Planet,Italian,17,3,5,Fast and smooth delivery.
+ORD00170,Thai Orchid,Thai,69,4,1,Delivery took way too long. Great taste and good portions.
+ORD00171,Pizza Planet,Italian,37,4,4,
+ORD00172,Spice Route,Indian,45,3,3,"Decent, nothing special."
+ORD00173,Burger Barn,American,22,4,4,Super quick delivery! Food was delicious.
+ORD00174,Spice Route,Indian,27,4,5,Great taste and good portions.
+ORD00175,Sushi Zen,Japanese,43,5,3,"Loved it, will order again."
+ORD00176,Thai Orchid,Thai,41,5,4,
+ORD00177,Dragon Wok,Chinese,32,4,4,Food was delicious.
+ORD00178,Sushi Zen,Japanese,52,3,3,Waited forever for this order.
+ORD00179,Burger Barn,American,55,4,3,Waited forever for this order. Great taste and good portions.
+ORD00180,Sushi Zen,Japanese,37,2,5,Food arrived cold.
+ORD00181,Green Bowl,Healthy,17,4,5,"Arrived early, very happy. Loved it, will order again."
+ORD00182,Dosa Corner,South Indian,28,4,5,Great taste and good portions.
+ORD00183,Dosa Corner,South Indian,23,4,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00184,Dragon Wok,Chinese,30,4,5,Food was delicious.
+ORD00185,Dosa Corner,South Indian,33,5,4,Great taste and good portions.
+ORD00186,Green Bowl,Healthy,15,5,5,
+ORD00187,Dosa Corner,South Indian,16,5,5,Super quick delivery! Great taste and good portions.
+ORD00188,Spice Route,Indian,64,5,2,"Delivery took way too long. Loved it, will order again."
+ORD00189,Sushi Zen,Japanese,35,4,5,"Loved it, will order again."
+ORD00190,Burger Barn,American,20,1,5,"Arrived early, very happy. Food was bland."
+ORD00191,Burger Barn,American,28,4,5,Great taste and good portions.
+ORD00192,Green Bowl,Healthy,32,3,5,"Decent, nothing special."
+ORD00193,Green Bowl,Healthy,40,4,3,Great taste and good portions.
+ORD00194,Green Bowl,Healthy,38,3,4,It was okay.
+ORD00195,Pizza Planet,Italian,42,4,2,Great taste and good portions.
+ORD00196,Burger Barn,American,14,3,4,Fast and smooth delivery.
+ORD00197,Thai Orchid,Thai,48,5,3,Food was delicious.
+ORD00198,Taco Fiesta,Mexican,34,4,4,Great taste and good portions.
+ORD00199,Dosa Corner,South Indian,17,4,4,Fast and smooth delivery. Food was delicious.
+ORD00200,Biryani House,Biryani,38,5,3,Food was delicious.
+ORD00201,Spice Route,Indian,26,5,4,"Loved it, will order again."
+ORD00202,Dragon Wok,Chinese,36,3,5,"Decent, nothing special."
+ORD00203,Dragon Wok,Chinese,21,5,5,"Arrived early, very happy. Loved it, will order again."
+ORD00204,Biryani House,Biryani,42,5,3,
+ORD00205,Taco Fiesta,Mexican,40,3,4,
+ORD00206,Biryani House,Biryani,27,5,5,
+ORD00207,Dragon Wok,Chinese,41,2,3,Quality was disappointing.
+ORD00208,Dosa Corner,South Indian,31,5,5,"Loved it, will order again."
+ORD00209,Biryani House,Biryani,44,5,3,"Loved it, will order again."
+ORD00210,Green Bowl,Healthy,41,4,5,"Loved it, will order again."
+ORD00211,Green Bowl,Healthy,25,4,5,"Arrived early, very happy. Loved it, will order again."
+ORD00212,Taco Fiesta,Mexican,67,2,1,Waited forever for this order. Food arrived cold.
+ORD00213,Pizza Planet,Italian,20,4,4,"Super quick delivery! Loved it, will order again."
+ORD00214,Dosa Corner,South Indian,33,3,4,Average experience.
+ORD00215,Sushi Zen,Japanese,47,4,2,Great taste and good portions.
+ORD00216,Burger Barn,American,34,3,4,Average experience.
+ORD00217,Burger Barn,American,30,4,4,"Loved it, will order again."
+ORD00218,Taco Fiesta,Mexican,21,4,5,"Arrived early, very happy. Food was delicious."
+ORD00219,Spice Route,Indian,40,2,3,Portion was too small.
+ORD00220,Dragon Wok,Chinese,41,4,3,"Loved it, will order again."
+ORD00221,Dosa Corner,South Indian,30,3,3,"Decent, nothing special."
+ORD00222,Taco Fiesta,Mexican,40,3,4,"Decent, nothing special."
+ORD00223,Sushi Zen,Japanese,55,5,1,Delivery took way too long. Great taste and good portions.
+ORD00224,Pizza Planet,Italian,28,4,4,Great taste and good portions.
+ORD00225,Spice Route,Indian,33,2,3,
+ORD00226,Sushi Zen,Japanese,50,5,2,
+ORD00227,Green Bowl,Healthy,25,3,5,"Arrived early, very happy."
+ORD00228,Green Bowl,Healthy,59,2,2,Arrived much later than expected. Food was bland.
+ORD00229,Thai Orchid,Thai,33,5,4,Food was delicious.
+ORD00230,Sushi Zen,Japanese,45,5,4,"Loved it, will order again."
+ORD00231,Green Bowl,Healthy,25,5,5,"Arrived early, very happy. Food was delicious."
+ORD00232,Taco Fiesta,Mexican,44,5,2,Great taste and good portions.
+ORD00233,Dosa Corner,South Indian,21,4,5,
+ORD00234,Burger Barn,American,36,4,4,Food was delicious.
+ORD00235,Taco Fiesta,Mexican,43,4,3,"Loved it, will order again."
+ORD00236,Dosa Corner,South Indian,17,5,5,Fast and smooth delivery. Great taste and good portions.
+ORD00237,Green Bowl,Healthy,48,5,2,
+ORD00238,Thai Orchid,Thai,42,5,5,Great taste and good portions.
+ORD00239,Spice Route,Indian,41,3,4,It was okay.
+ORD00240,Thai Orchid,Thai,54,4,2,"Waited forever for this order. Loved it, will order again."
+ORD00241,Pizza Planet,Italian,27,4,4,Food was delicious.
+ORD00242,Green Bowl,Healthy,23,4,5,
+ORD00243,Green Bowl,Healthy,28,5,5,"Loved it, will order again."
+ORD00244,Pizza Planet,Italian,29,4,4,Great taste and good portions.
+ORD00245,Spice Route,Indian,41,5,3,"Loved it, will order again."
+ORD00246,Burger Barn,American,29,4,5,
+ORD00247,Dragon Wok,Chinese,28,4,5,Great taste and good portions.
+ORD00248,Sushi Zen,Japanese,49,5,2,Great taste and good portions.
+ORD00249,Burger Barn,American,27,4,4,
+ORD00250,Sushi Zen,Japanese,48,5,3,
+ORD00251,Pizza Planet,Italian,13,4,4,
+ORD00252,Pizza Planet,Italian,32,4,4,
+ORD00253,Thai Orchid,Thai,41,5,2,Great taste and good portions.
+ORD00254,Green Bowl,Healthy,29,5,5,Great taste and good portions.
+ORD00255,Burger Barn,American,18,3,5,
+ORD00256,Biryani House,Biryani,35,5,3,Food was delicious.
+ORD00257,Thai Orchid,Thai,50,5,2,Great taste and good portions.
+ORD00258,Thai Orchid,Thai,45,3,3,"Decent, nothing special."
+ORD00259,Spice Route,Indian,28,5,4,"Loved it, will order again."
+ORD00260,Spice Route,Indian,29,4,5,"Loved it, will order again."
+ORD00261,Spice Route,Indian,32,4,3,Food was delicious.
+ORD00262,Dragon Wok,Chinese,57,3,2,Arrived much later than expected.
+ORD00263,Sushi Zen,Japanese,42,3,4,Average experience.
+ORD00264,Biryani House,Biryani,32,2,4,Portion was too small.
+ORD00265,Burger Barn,American,34,3,3,Average experience.
+ORD00266,Pizza Planet,Italian,27,4,5,"Loved it, will order again."
+ORD00267,Pizza Planet,Italian,32,3,4,Average experience.
+ORD00268,Pizza Planet,Italian,31,3,4,"Decent, nothing special."
+ORD00269,Biryani House,Biryani,38,5,3,Great taste and good portions.
+ORD00270,Dragon Wok,Chinese,41,2,3,
+ORD00271,Green Bowl,Healthy,62,3,1,Delivery took way too long.
+ORD00272,Taco Fiesta,Mexican,39,4,4,"Loved it, will order again."
+ORD00273,Biryani House,Biryani,24,5,5,"Arrived early, very happy. Great taste and good portions."
+ORD00274,Spice Route,Indian,37,5,4,"Loved it, will order again."
+ORD00275,Spice Route,Indian,40,4,4,Great taste and good portions.
+ORD00276,Biryani House,Biryani,56,5,2,Delivery took way too long. Food was delicious.
+ORD00277,Green Bowl,Healthy,47,5,4,Great taste and good portions.
+ORD00278,Biryani House,Biryani,39,4,4,Food was delicious.
+ORD00279,Taco Fiesta,Mexican,47,3,3,
+ORD00280,Sushi Zen,Japanese,57,3,2,
+ORD00281,Biryani House,Biryani,44,5,3,Great taste and good portions.
+ORD00282,Green Bowl,Healthy,59,3,1,Delivery took way too long.
+ORD00283,Biryani House,Biryani,32,5,4,Food was delicious.
+ORD00284,Pizza Planet,Italian,23,4,5,"Arrived early, very happy. Food was delicious."
+ORD00285,Green Bowl,Healthy,20,5,5,Super quick delivery! Food was delicious.
+ORD00286,Green Bowl,Healthy,15,5,5,
+ORD00287,Green Bowl,Healthy,40,5,4,Food was delicious.
+ORD00288,Thai Orchid,Thai,47,3,2,
+ORD00289,Thai Orchid,Thai,35,4,3,"Loved it, will order again."
+ORD00290,Pizza Planet,Italian,35,3,5,Average experience.
+ORD00291,Dosa Corner,South Indian,69,4,1,Arrived much later than expected. Food was delicious.
+ORD00292,Biryani House,Biryani,39,5,2,"Loved it, will order again."
+ORD00293,Burger Barn,American,33,4,5,"Loved it, will order again."
+ORD00294,Thai Orchid,Thai,34,4,4,"Loved it, will order again."
+ORD00295,Biryani House,Biryani,55,4,2,Waited forever for this order. Great taste and good portions.
+ORD00296,Dragon Wok,Chinese,45,3,3,Average experience.
+ORD00297,Spice Route,Indian,39,3,4,
+ORD00298,Green Bowl,Healthy,55,4,2,Waited forever for this order. Food was delicious.
+ORD00299,Dragon Wok,Chinese,21,3,5,Super quick delivery!
+ORD00300,Green Bowl,Healthy,49,3,2,"Decent, nothing special."
+ORD00301,Biryani House,Biryani,50,4,2,"Loved it, will order again."
+ORD00302,Biryani House,Biryani,50,4,3,Great taste and good portions.
+ORD00303,Sushi Zen,Japanese,47,3,3,Average experience.
+ORD00304,Dragon Wok,Chinese,40,3,2,It was okay.
+ORD00305,Sushi Zen,Japanese,41,4,4,Great taste and good portions.
+ORD00306,Dosa Corner,South Indian,38,5,4,Great taste and good portions.
+ORD00307,Green Bowl,Healthy,32,4,4,Food was delicious.
+ORD00308,Burger Barn,American,19,4,5,
+ORD00309,Taco Fiesta,Mexican,44,3,3,"Decent, nothing special."
+ORD00310,Sushi Zen,Japanese,49,4,2,Great taste and good portions.
+ORD00311,Taco Fiesta,Mexican,19,4,5,Super quick delivery! Great taste and good portions.
+ORD00312,Spice Route,Indian,29,4,5,Great taste and good portions.
+ORD00313,Green Bowl,Healthy,22,4,5,Super quick delivery! Great taste and good portions.
+ORD00314,Burger Barn,American,32,5,3,"Loved it, will order again."
+ORD00315,Taco Fiesta,Mexican,40,5,3,"Loved it, will order again."
+ORD00316,Spice Route,Indian,27,4,5,
+ORD00317,Spice Route,Indian,23,5,5,Fast and smooth delivery. Great taste and good portions.
+ORD00318,Green Bowl,Healthy,28,5,4,"Loved it, will order again."
+ORD00319,Spice Route,Indian,57,3,1,Waited forever for this order.
+ORD00320,Sushi Zen,Japanese,44,5,3,Food was delicious.
+ORD00321,Dragon Wok,Chinese,37,5,4,Great taste and good portions.
+ORD00322,Taco Fiesta,Mexican,41,5,3,"Loved it, will order again."
+ORD00323,Dosa Corner,South Indian,18,3,5,Fast and smooth delivery.
+ORD00324,Spice Route,Indian,40,5,4,"Loved it, will order again."
+ORD00325,Green Bowl,Healthy,50,4,3,"Loved it, will order again."
+ORD00326,Taco Fiesta,Mexican,30,5,4,Great taste and good portions.
+ORD00327,Green Bowl,Healthy,26,4,5,Food was delicious.
+ORD00328,Sushi Zen,Japanese,46,4,4,"Loved it, will order again."
+ORD00329,Sushi Zen,Japanese,41,3,3,Average experience.
+ORD00330,Thai Orchid,Thai,24,4,5,Super quick delivery! Food was delicious.
+ORD00331,Green Bowl,Healthy,37,4,4,Great taste and good portions.
+ORD00332,Burger Barn,American,26,3,5,Average experience.
+ORD00333,Dosa Corner,South Indian,28,4,5,Great taste and good portions.
+ORD00334,Biryani House,Biryani,43,4,3,Food was delicious.
+ORD00335,Taco Fiesta,Mexican,29,4,5,"Loved it, will order again."
+ORD00336,Dosa Corner,South Indian,57,5,2,
+ORD00337,Sushi Zen,Japanese,42,4,5,"Loved it, will order again."
+ORD00338,Sushi Zen,Japanese,33,4,5,
+ORD00339,Sushi Zen,Japanese,44,5,2,"Loved it, will order again."
+ORD00340,Green Bowl,Healthy,44,4,3,Food was delicious.
+ORD00341,Burger Barn,American,29,3,4,Average experience.
+ORD00342,Biryani House,Biryani,43,3,3,"Decent, nothing special."
+ORD00343,Sushi Zen,Japanese,52,4,2,Delivery took way too long. Great taste and good portions.
+ORD00344,Sushi Zen,Japanese,46,5,3,
+ORD00345,Thai Orchid,Thai,51,4,3,Waited forever for this order. Food was delicious.
+ORD00346,Sushi Zen,Japanese,59,4,2,
+ORD00347,Sushi Zen,Japanese,46,4,2,"Loved it, will order again."
+ORD00348,Sushi Zen,Japanese,46,4,2,"Loved it, will order again."
+ORD00349,Dosa Corner,South Indian,32,5,5,"Loved it, will order again."
+ORD00350,Sushi Zen,Japanese,55,3,3,
+ORD00351,Pizza Planet,Italian,32,5,4,Great taste and good portions.
+ORD00352,Green Bowl,Healthy,24,5,5,"Arrived early, very happy. Food was delicious."
+ORD00353,Dosa Corner,South Indian,41,5,3,Food was delicious.
+ORD00354,Burger Barn,American,33,2,5,
+ORD00355,Spice Route,Indian,37,4,3,Food was delicious.
+ORD00356,Dragon Wok,Chinese,24,3,5,"Arrived early, very happy."
+ORD00357,Dragon Wok,Chinese,37,3,3,Average experience.
+ORD00358,Dragon Wok,Chinese,27,4,5,Food was delicious.
+ORD00359,Dosa Corner,South Indian,14,4,5,Super quick delivery! Great taste and good portions.
+ORD00360,Taco Fiesta,Mexican,37,3,3,Average experience.
+ORD00361,Dosa Corner,South Indian,18,5,5,"Arrived early, very happy. Loved it, will order again."
+ORD00362,Biryani House,Biryani,28,5,5,Great taste and good portions.
+ORD00363,Thai Orchid,Thai,30,5,4,"Loved it, will order again."
+ORD00364,Biryani House,Biryani,44,4,3,Great taste and good portions.
+ORD00365,Green Bowl,Healthy,54,4,3,"Waited forever for this order. Loved it, will order again."
+ORD00366,Taco Fiesta,Mexican,14,4,4,
+ORD00367,Dragon Wok,Chinese,32,4,5,"Loved it, will order again."
+ORD00368,Taco Fiesta,Mexican,41,4,4,"Loved it, will order again."
+ORD00369,Burger Barn,American,12,3,5,
+ORD00370,Dragon Wok,Chinese,36,5,4,Great taste and good portions.
+ORD00371,Dosa Corner,South Indian,10,5,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00372,Green Bowl,Healthy,44,4,3,Food was delicious.
+ORD00373,Spice Route,Indian,27,4,5,Great taste and good portions.
+ORD00374,Pizza Planet,Italian,49,2,2,
+ORD00375,Sushi Zen,Japanese,67,2,2,Delivery took way too long. Food arrived cold.
+ORD00376,Dragon Wok,Chinese,45,3,2,Average experience.
+ORD00377,Sushi Zen,Japanese,43,4,3,"Loved it, will order again."
+ORD00378,Burger Barn,American,17,3,5,
+ORD00379,Taco Fiesta,Mexican,25,3,5,"Arrived early, very happy."
+ORD00380,Taco Fiesta,Mexican,25,4,5,Fast and smooth delivery. Food was delicious.
+ORD00381,Taco Fiesta,Mexican,37,2,5,
+ORD00382,Biryani House,Biryani,43,5,3,Food was delicious.
+ORD00383,Biryani House,Biryani,45,4,3,Great taste and good portions.
+ORD00384,Burger Barn,American,23,4,5,Fast and smooth delivery. Great taste and good portions.
+ORD00385,Dragon Wok,Chinese,31,4,4,"Loved it, will order again."
+ORD00386,Taco Fiesta,Mexican,65,4,1,
+ORD00387,Dosa Corner,South Indian,27,5,5,
+ORD00388,Biryani House,Biryani,45,4,3,
+ORD00389,Biryani House,Biryani,28,5,5,"Loved it, will order again."
+ORD00390,Dragon Wok,Chinese,41,5,4,"Loved it, will order again."
+ORD00391,Burger Barn,American,32,4,4,"Loved it, will order again."
+ORD00392,Green Bowl,Healthy,32,4,4,"Loved it, will order again."
+ORD00393,Dragon Wok,Chinese,25,4,5,Super quick delivery! Great taste and good portions.
+ORD00394,Dragon Wok,Chinese,37,3,3,It was okay.
+ORD00395,Burger Barn,American,36,5,3,Great taste and good portions.
+ORD00396,Dosa Corner,South Indian,52,4,2,Delivery took way too long. Great taste and good portions.
+ORD00397,Thai Orchid,Thai,39,3,3,It was okay.
+ORD00398,Pizza Planet,Italian,22,5,4,"Super quick delivery! Loved it, will order again."
+ORD00399,Green Bowl,Healthy,19,3,5,Fast and smooth delivery.
+ORD00400,Dragon Wok,Chinese,56,2,2,Waited forever for this order. Food was bland.
+ORD00401,Biryani House,Biryani,49,5,3,"Loved it, will order again."
+ORD00402,Pizza Planet,Italian,47,5,4,Great taste and good portions.
+ORD00403,Dosa Corner,South Indian,27,4,5,"Loved it, will order again."
+ORD00404,Dosa Corner,South Indian,30,4,4,
+ORD00405,Biryani House,Biryani,40,5,3,
+ORD00406,Spice Route,Indian,30,3,5,
+ORD00407,Spice Route,Indian,19,4,5,"Arrived early, very happy. Loved it, will order again."
+ORD00408,Dosa Corner,South Indian,30,5,5,
+ORD00409,Thai Orchid,Thai,82,3,1,
+ORD00410,Taco Fiesta,Mexican,67,2,1,Waited forever for this order. Food arrived cold.
+ORD00411,Green Bowl,Healthy,57,3,2,
+ORD00412,Sushi Zen,Japanese,61,2,1,
+ORD00413,Sushi Zen,Japanese,53,3,2,Arrived much later than expected.
+ORD00414,Biryani House,Biryani,39,5,4,"Loved it, will order again."
+ORD00415,Burger Barn,American,12,4,4,"Arrived early, very happy. Food was delicious."
+ORD00416,Spice Route,Indian,36,5,4,Great taste and good portions.
+ORD00417,Sushi Zen,Japanese,41,3,3,
+ORD00418,Green Bowl,Healthy,32,5,5,Great taste and good portions.
+ORD00419,Thai Orchid,Thai,29,5,3,
+ORD00420,Pizza Planet,Italian,34,4,4,
+ORD00421,Dragon Wok,Chinese,63,3,1,Arrived much later than expected.
+ORD00422,Thai Orchid,Thai,34,4,5,
+ORD00423,Spice Route,Indian,47,2,3,Food was bland.
+ORD00424,Pizza Planet,Italian,23,5,5,"Super quick delivery! Loved it, will order again."
+ORD00425,Biryani House,Biryani,53,5,3,Delivery took way too long. Food was delicious.
+ORD00426,Sushi Zen,Japanese,58,3,2,Waited forever for this order.
+ORD00427,Burger Barn,American,26,4,5,"Loved it, will order again."
+ORD00428,Pizza Planet,Italian,29,5,4,Food was delicious.
+ORD00429,Biryani House,Biryani,30,5,5,"Loved it, will order again."
+ORD00430,Sushi Zen,Japanese,71,3,1,Arrived much later than expected.
+ORD00431,Green Bowl,Healthy,21,4,5,"Arrived early, very happy. Food was delicious."
+ORD00432,Taco Fiesta,Mexican,38,4,1,
+ORD00433,Dragon Wok,Chinese,32,5,5,Food was delicious.
+ORD00434,Sushi Zen,Japanese,54,5,1,Delivery took way too long. Food was delicious.
+ORD00435,Burger Barn,American,27,4,5,"Loved it, will order again."
+ORD00436,Taco Fiesta,Mexican,30,4,5,Food was delicious.
+ORD00437,Dragon Wok,Chinese,43,4,2,Great taste and good portions.
+ORD00438,Burger Barn,American,33,4,4,Food was delicious.
+ORD00439,Burger Barn,American,33,3,4,"Decent, nothing special."
+ORD00440,Biryani House,Biryani,42,3,4,"Decent, nothing special."
+ORD00441,Biryani House,Biryani,37,3,3,Average experience.
+ORD00442,Biryani House,Biryani,35,4,4,Food was delicious.
+ORD00443,Green Bowl,Healthy,10,5,5,Fast and smooth delivery. Food was delicious.
+ORD00444,Dosa Corner,South Indian,29,5,5,Food was delicious.
+ORD00445,Burger Barn,American,33,5,4,Great taste and good portions.
+ORD00446,Pizza Planet,Italian,19,4,4,
+ORD00447,Sushi Zen,Japanese,37,5,3,Great taste and good portions.
+ORD00448,Dosa Corner,South Indian,36,5,3,"Loved it, will order again."
+ORD00449,Taco Fiesta,Mexican,47,5,2,Food was delicious.
+ORD00450,Sushi Zen,Japanese,63,5,2,Delivery took way too long. Great taste and good portions.
+ORD00451,Green Bowl,Healthy,39,3,3,
+ORD00452,Dosa Corner,South Indian,18,5,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00453,Thai Orchid,Thai,37,5,5,
+ORD00454,Burger Barn,American,45,4,2,
+ORD00455,Spice Route,Indian,39,5,3,Great taste and good portions.
+ORD00456,Pizza Planet,Italian,31,3,4,"Decent, nothing special."
+ORD00457,Taco Fiesta,Mexican,41,4,4,Food was delicious.
+ORD00458,Dosa Corner,South Indian,18,4,5,Fast and smooth delivery. Food was delicious.
+ORD00459,Sushi Zen,Japanese,48,3,3,It was okay.
+ORD00460,Dosa Corner,South Indian,20,5,5,"Fast and smooth delivery. Loved it, will order again."
+ORD00461,Green Bowl,Healthy,41,5,4,Food was delicious.
+ORD00462,Biryani House,Biryani,55,4,2,Waited forever for this order. Food was delicious.
+ORD00463,Pizza Planet,Italian,25,5,5,Fast and smooth delivery. Great taste and good portions.
+ORD00464,Thai Orchid,Thai,43,5,2,"Loved it, will order again."
+ORD00465,Sushi Zen,Japanese,48,5,1,Food was delicious.
+ORD00466,Green Bowl,Healthy,19,4,4,"Arrived early, very happy. Great taste and good portions."
+ORD00467,Taco Fiesta,Mexican,25,3,4,Fast and smooth delivery.
+ORD00468,Spice Route,Indian,42,5,3,Food was delicious.
+ORD00469,Pizza Planet,Italian,31,4,4,Great taste and good portions.
+ORD00470,Dosa Corner,South Indian,33,5,5,"Loved it, will order again."
+ORD00471,Burger Barn,American,24,5,5,"Arrived early, very happy. Loved it, will order again."
+ORD00472,Thai Orchid,Thai,43,5,3,
+ORD00473,Thai Orchid,Thai,27,5,4,Food was delicious.
+ORD00474,Dragon Wok,Chinese,48,3,3,"Decent, nothing special."
+ORD00475,Thai Orchid,Thai,24,5,5,"Arrived early, very happy. Food was delicious."
+ORD00476,Taco Fiesta,Mexican,42,4,4,Great taste and good portions.
+ORD00477,Dosa Corner,South Indian,25,5,4,"Super quick delivery! Loved it, will order again."
+ORD00478,Dragon Wok,Chinese,25,4,5,Fast and smooth delivery. Food was delicious.
+ORD00479,Biryani House,Biryani,54,4,2,"Waited forever for this order. Loved it, will order again."
+ORD00480,Sushi Zen,Japanese,39,4,4,Great taste and good portions.
+ORD00481,Green Bowl,Healthy,26,4,4,Great taste and good portions.
+ORD00482,Green Bowl,Healthy,16,4,5,Super quick delivery! Great taste and good portions.
+ORD00483,Burger Barn,American,29,3,5,It was okay.
+ORD00484,Dragon Wok,Chinese,30,4,3,"Loved it, will order again."
+ORD00485,Burger Barn,American,20,2,5,"Arrived early, very happy. Portion was too small."
+ORD00486,Spice Route,Indian,36,5,4,Great taste and good portions.
+ORD00487,Dragon Wok,Chinese,30,3,5,"Decent, nothing special."
+ORD00488,Thai Orchid,Thai,35,4,4,Great taste and good portions.
+ORD00489,Thai Orchid,Thai,38,4,4,Great taste and good portions.
+ORD00490,Pizza Planet,Italian,33,5,4,"Loved it, will order again."
+ORD00491,Dosa Corner,South Indian,11,5,5,
+ORD00492,Sushi Zen,Japanese,44,3,4,
+ORD00493,Dragon Wok,Chinese,21,5,5,Fast and smooth delivery. Food was delicious.
+ORD00494,Taco Fiesta,Mexican,33,5,4,
+ORD00495,Pizza Planet,Italian,33,5,5,
+ORD00496,Sushi Zen,Japanese,57,1,3,
+ORD00497,Dragon Wok,Chinese,32,2,4,Food was bland.
+ORD00498,Dragon Wok,Chinese,24,4,5,Super quick delivery! Great taste and good portions.
+ORD00499,Pizza Planet,Italian,37,5,4,"Loved it, will order again."
+ORD00500,Sushi Zen,Japanese,57,4,2,Arrived much later than expected. Great taste and good portions.
