@@ -15,7 +15,7 @@ from streamlit.errors import StreamlitSecretNotFoundError
 
 ROOT = Path(__file__).resolve().parent
 SAMPLE_PATH = ROOT / "data" / "sample_restaurant_reviews.csv"
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 ROOT_CAUSES = ("Food", "Delivery", "Packaging", "Price", "Other")
 REQUIRED_COLUMNS = (
     "order_id",
